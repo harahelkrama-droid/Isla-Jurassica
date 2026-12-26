@@ -1,0 +1,6 @@
+{
+  "name": "Isla Jurássica: Park & Dino Tycoon",
+  "description": "Um jogo idêntico e melhorado inspirado em Jurassic Park Builder com gráficos polidos em metal escovado, portos de suprimentos, e batalhas de arena por turnos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
